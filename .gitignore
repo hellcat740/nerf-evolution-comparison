@@ -1,0 +1,28 @@
+# 数据集（体积大，可重新下载）
+data/
+datasets/
+*.npz
+
+# 训练输出
+outputs/
+runs/
+checkpoints/
+*.ckpt
+*.pth
+*.ply
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# 日志与大文件
+*.log
+wandb/
+.ipynb_checkpoints/
+
+# 系统文件
+Thumbs.db
+.DS_Store
