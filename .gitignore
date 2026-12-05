@@ -11,6 +11,9 @@ checkpoints/
 *.pth
 *.ply
 
+# 本地工具（不提交）
+.tools/
+
 # Python
 __pycache__/
 *.pyc
