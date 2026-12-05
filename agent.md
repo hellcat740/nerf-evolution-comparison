@@ -109,7 +109,7 @@
 | PyTorch | 未安装 |
 | conda | 不可用 |
 | 磁盘剩余空间 | 未能读取，待确认 |
-| 版本管理 | git 仓库已初始化（`main` 分支） |
+| 版本管理 | git `main` 分支；公开远程仓库：https://github.com/hellcat740/nerf-evolution-comparison |
 
 V100 的算力为 7.0（Volta），不支持 bf16，部分新实现的默认配置需要调整后才能运行。
 
@@ -120,6 +120,7 @@ V100 的算力为 7.0（Volta），不支持 bf16，部分新实现的默认配�
 | 2026-12-04 | 阅读作业要求（docx）、方案文档、NeRF 论文讲解 | 完成，要求摘要见第 1 节 |
 | 2026-12-04 | 初始化 git 仓库，建立本进度文件 | 完成 |
 | 2026-12-05 | 按 4060 Laptop 有限算力重新筛选实验 | 确定 NeRF、TensoRF、Instant-NGP、3DGS 四模型；统一 NeRF Synthetic，正式实验固定 lego/chair/hotdog、400×400、60 分钟预算 |
+| 2026-12-05 | 创建 GitHub 公开仓库并推送 main | https://github.com/hellcat740/nerf-evolution-comparison；本地凭据与工具通过 `.gitignore` 排除 |
 
 ## 6. 下一步
 
